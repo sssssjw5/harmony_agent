@@ -1,0 +1,51 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-02-28T21:16:54.276939",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 0,
+    "errors": 1
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "error",
+      "message": "模型调用失败: Connection error.",
+      "duration_seconds": 51.96068501472473,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              500,
+              920
+            ]
+          },
+          "thinking": "<think>当前界面是记账App主页面，需要点击底部的添加按钮来新增一笔记录</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260228_211621_403956.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              500,
+              920
+            ]
+          },
+          "thinking": "<think>当前界面是添加账单页面，需要选择支出类别为'医疗'，然后点击账单金额右侧的输入区域，输入金额 25</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260228_211650_822670.png"
+        }
+      ]
+    }
+  ]
+}

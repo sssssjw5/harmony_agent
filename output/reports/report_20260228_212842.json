@@ -1,0 +1,81 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-02-28T21:28:42.422414",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "failed",
+      "message": "连续 3 次操作后屏幕均无变化，判定为操作无效，跳过当前用例",
+      "duration_seconds": 38.0906400680542,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              510,
+              950
+            ]
+          },
+          "thinking": "<think>根据测试步骤，当前需要点击页面底部中间的'添加记账'按钮（通常是 '+' 号按钮）。</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260228_212814_391801.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              510,
+              950
+            ]
+          },
+          "thinking": "<think>根据测试步骤，当前需要点击页面底部中间的'添加记账'按钮（通常是 '+' 号按钮）。</think><answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260228_212822_501897.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              510,
+              950
+            ]
+          },
+          "thinking": "<think>根据测试步骤，当前需要点击页面底部中间的'添加记账'按钮（通常是 '+' 号按钮）。</think><answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260228_212831_033787.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              510,
+              950
+            ]
+          },
+          "thinking": "<think>根据测试步骤，当前需要点击页面底部中间的'添加记账'按钮（通常是 '+' 号按钮）。</think><answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step4_20260228_212839_589081.png"
+        }
+      ]
+    }
+  ]
+}

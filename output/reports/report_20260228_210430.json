@@ -1,0 +1,66 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-02-28T21:04:30.328939",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "failed",
+      "message": "连续 2 次操作后屏幕无变化，操作未生效，跳过当前用例",
+      "duration_seconds": 20.981271028518677,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              500,
+              920
+            ]
+          },
+          "thinking": "<think>当前界面是记账App主页面，需要点击底部的添加按钮来新增一笔记录</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260228_210416_143635.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              300,
+              300
+            ]
+          },
+          "thinking": "<think>当前界面是添加账单页面，需要选择支出类别</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260228_210422_689377.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              300,
+              300
+            ]
+          },
+          "thinking": "<think>当前界面是添加账单页面，需要选择支出类别为'医疗'</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260228_210428_233863.png"
+        }
+      ]
+    }
+  ]
+}

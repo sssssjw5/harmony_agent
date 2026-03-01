@@ -149,6 +149,7 @@ APP_PACKAGES: dict[str, str] = {
     "国家税务总局": "cn.gov.chinatax.gt4.hm",
     "建设银行": "com.ccb.mobilebank.hm",
     "快手极速版": "com.kuaishou.hmnebula",
+    "轻账": "com.example.accounting",
     
     # HarmonyOS 系统应用 - 工具类
     "浏览器": "com.huawei.hmos.browser",

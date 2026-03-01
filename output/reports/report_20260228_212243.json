@@ -1,0 +1,85 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-02-28T21:22:43.172759",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "failed",
+      "message": "连续 3 次操作后屏幕均无变化，判定为操作无效，跳过当前用例",
+      "duration_seconds": 29.288511276245117,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              500,
+              920
+            ]
+          },
+          "thinking": "<think>当前界面是记账App主页面，需要点击底部的添加按钮来新增一笔记录</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260228_212222_047351.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              300,
+              300
+            ]
+          },
+          "thinking": "<think>当前界面是添加账单页面，需要选择支出类别</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260228_212227_572099.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Swipe",
+            "start": [
+              500,
+              500
+            ],
+            "end": [
+              500,
+              100
+            ]
+          },
+          "thinking": "<think>当前界面是添加账单页面，需要选择支出类别。由于上一步的点击操作未生效，可能是点击坐标不准确或元素不可点击。尝试调整坐标并滑动页面。</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260228_212233_023596.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              500,
+              500
+            ]
+          },
+          "thinking": "<think>当前界面是添加账单页面，需要选择支出类别。由于之前的点击操作未生效，尝试大幅调整点击坐标。</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step4_20260228_212241_084012.png"
+        }
+      ]
+    }
+  ]
+}

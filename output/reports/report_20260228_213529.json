@@ -1,0 +1,111 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-02-28T21:35:29.563304",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "failed",
+      "message": "连续 3 次操作后屏幕均无变化，判定为操作无效，跳过当前用例",
+      "duration_seconds": 49.79606580734253,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "<think> 当前界面是记账App的主页面，需要点击底部中间的'添加记账'按钮（通常是 '+' 号按钮）来新增一笔支出记录。</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260228_213448_029719.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "<think> 当前界面是添加账单页面，需要选择支出类别为'医疗'。</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260228_213454_713435.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              402,
+              379
+            ]
+          },
+          "thinking": "<think><think> 当前界面是添加账单页面，需要选择支出类别为'医疗'。</think>\n<answer></think><answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260228_213502_050828.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              402,
+              379
+            ]
+          },
+          "thinking": "<think><think><think> 当前界面是添加账单页面，需要选择支出类别为'医疗'。</think>\n<answer></think><answer></think><answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step4_20260228_213510_444983.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              402,
+              379
+            ]
+          },
+          "thinking": "<think> 当前界面是添加账单页面，需要选择支出类别为'医疗'。</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step5_20260228_213519_146060.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              402,
+              379
+            ]
+          },
+          "thinking": "<think> 当前界面是添加账单页面，需要选择支出类别为'医疗'。</think>\n<answer>",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step6_20260228_213526_585324.png"
+        }
+      ]
+    }
+  ]
+}

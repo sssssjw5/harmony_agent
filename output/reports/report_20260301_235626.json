@@ -1,0 +1,36 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-01T23:56:26.243797",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 0,
+    "errors": 1
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "error",
+      "message": "模型调用失败: Connection error.",
+      "duration_seconds": 21.369566917419434,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前界面是记账App的主页面，需要点击底部中间的'添加记账'按钮（通常是 '+' 号按钮）来新增一笔支出记录。根据提供的坐标参考，底部中间的'添加记账'按钮的坐标是 [499, 910]。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260301_235612_928827.png"
+        }
+      ]
+    }
+  ]
+}

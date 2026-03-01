@@ -1,0 +1,141 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-02-28T22:11:26.568367",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 0,
+    "errors": 1
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "error",
+      "message": "模型调用失败: Error code: 400 - {'error': {'code': '1210', 'message': 'API 调用参数有误，请检查文档。Input validation error: `inputs` tokens + `max_new_tokens` must be <= 16384. Given: 16603 `inputs` tokens and 2048 `max_new_tokens`'}}",
+      "duration_seconds": 109.47543811798096,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前界面是记账App的主页面，需要点击底部中间的'添加记账'按钮（通常是 '+' 号按钮）来新增一笔支出记录。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260228_220942_279922.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要选择支出类别。根据测试步骤，下一步是选择支出类别为'医疗'。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260228_220949_469083.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要输入账单金额。根据测试步骤，下一步是点击账单金额右侧的输入区域，输入金额 25。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260228_220956_729472.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要输入账单金额。根据测试步骤，下一步是点击账单金额右侧的输入区域，输入金额 25。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step4_20260228_221005_126088.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要输入账单金额。根据测试步骤，下一步是点击账单金额右侧的输入区域，输入金额 25。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step5_20260228_221014_755411.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要输入账单金额。根据测试步骤，下一步是点击账单金额右侧的输入区域，输入金额 25。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step6_20260228_221023_386825.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要输入账单金额。根据测试步骤，下一步是点击账单金额输入框，输入金额 25。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step7_20260228_221032_136871.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要输入账单金额。根据测试步骤，下一步是点击账单金额输入框，输入金额 25。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step8_20260228_221041_027808.png"
+        }
+      ]
+    }
+  ]
+}
