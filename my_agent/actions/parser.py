@@ -97,6 +97,16 @@ def _parse_do_action(response: str) -> dict[str, Any]:
     """Parse a do(...) call using AST for safety."""
     try:
         sanitized = response.replace('\n', '\\n').replace('\r', '\\r').replace('\t', '\\t')
+        
+        # Auto-fix common bracket/parenthesis typos from LLM
+        if "[" in sanitized and "]" not in sanitized:
+            if sanitized.endswith(")"):
+                sanitized = sanitized[:-1] + "])"
+            else:
+                sanitized += "]"
+        if sanitized.count("(") > sanitized.count(")"):
+            sanitized += ")"
+            
         tree = ast.parse(sanitized, mode="eval")
         if not isinstance(tree.body, ast.Call):
             raise ValueError("Expected a function call")

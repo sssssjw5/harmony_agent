@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>轻账 自动测试报告</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; background: #f5f7fa; color: #333; padding: 24px; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 24px; margin-bottom: 8px; }
+  .meta { color: #666; margin-bottom: 24px; font-size: 14px; }
+
+  .summary { display: flex; gap: 16px; margin-bottom: 24px; }
+  .summary .card { flex: 1; background: #fff; border-radius: 8px; padding: 16px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .summary .card .num { font-size: 32px; font-weight: 700; }
+  .summary .card .label { font-size: 13px; color: #888; margin-top: 4px; }
+  .card.pass .num { color: #22c55e; }
+  .card.fail .num { color: #ef4444; }
+  .card.error .num { color: #f59e0b; }
+  .card.total .num { color: #3b82f6; }
+
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  th { background: #f8fafc; text-align: left; padding: 12px 16px; font-size: 13px; color: #666; border-bottom: 1px solid #e2e8f0; }
+  td { padding: 12px 16px; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+  tr.passed td { border-left: 3px solid #22c55e; }
+  tr.failed td { border-left: 3px solid #ef4444; }
+  tr.error td  { border-left: 3px solid #f59e0b; }
+
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+  .badge.passed { background: #dcfce7; color: #166534; }
+  .badge.failed { background: #fee2e2; color: #991b1b; }
+  .badge.error  { background: #fef3c7; color: #92400e; }
+
+  .message { max-width: 300px; word-break: break-word; }
+
+  .steps-row td { padding: 8px 16px; background: #fafbfc; }
+  .step { padding: 8px 0; border-bottom: 1px dashed #e2e8f0; font-size: 13px; }
+  .step:last-child { border-bottom: none; }
+  .step-status { font-weight: 600; }
+  .step.ok .step-status { color: #22c55e; }
+  .step.err .step-status { color: #ef4444; }
+  .step-action, .step-thinking { color: #555; margin-top: 2px; word-break: break-all; }
+  .screenshot-thumb { display: block; max-width: 200px; margin-top: 6px; border: 1px solid #e2e8f0; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>轻账 自动测试报告</h1>
+  <div class="meta">生成时间: 2026-03-02 21:51:12 &nbsp;|&nbsp; 总耗时: 128.1s</div>
+
+  <div class="summary">
+    <div class="card total"><div class="num">1</div><div class="label">总计</div></div>
+    <div class="card pass"><div class="num">0</div><div class="label">通过</div></div>
+    <div class="card fail"><div class="num">0</div><div class="label">失败</div></div>
+    <div class="card error"><div class="num">1</div><div class="label">错误</div></div>
+    <div class="card"><div class="num">0.0%</div><div class="label">通过率</div></div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>名称</th><th>状态</th><th>耗时</th><th>步数</th><th>信息</th></tr>
+    </thead>
+    <tbody>
+      
+                <tr class="error">
+                    <td>TC002</td>
+                    <td>添加一笔收入记录 - 奖金</td>
+                    <td><span class="badge error">ERROR</span></td>
+                    <td>128.1s</td>
+                    <td>10</td>
+                    <td class="message">模型调用失败: Error code: 400 - {'error': {'code': '1210', 'message': 'API 调用参数有误，请检查文档。Input validation error: `inputs` tokens + `max_new_tokens` must be <= 16384. Given: 17212 `inputs` tokens and 2048 `max_new_tokens`'}}</td>
+                </tr>
+                <tr class="steps-row">
+                    <td colspan="6"><div class="step ok">
+                    <strong>步骤 1</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [499, 910]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是记账App的主页面，需要点击页面底部的'添加记账'按钮。
+2. 目标：找到并点击页面底部的'添加记账'按钮。
+3. 观察：在当前屏幕中，底部中间有一个'[可点击区域:Image]'，坐标为[499, 910]，应该是'添加记账'按钮。
+4. 决策：点击该按钮以进入记账添加界面。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step1_20260302_214911_042940.png" class="screenshot-thumb" alt="step 1" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 2</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [750, 164]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是添加账单页面，已经点击了'添加记账'按钮。
+2. 目标：切换到'收入'标签，选择收入类别为'奖金'。
+3. 观察：在当前屏幕中，'收入'标签是灰色的，需要点击'收入'标签。
+4. 决策：点击'收入'标签以切换到收入类别选择。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step2_20260302_214918_957132.png" class="screenshot-thumb" alt="step 2" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 3</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [209, 379]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是添加账单页面，已经点击了'收入'标签。
+2. 目标：选择收入类别为'奖金'。
+3. 观察：在当前屏幕中，'奖金'图标是黑色的，表示已选中。
+4. 决策：点击'奖金'图标以确认选择。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step3_20260302_214926_907653.png" class="screenshot-thumb" alt="step 3" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 4</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 377]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是添加账单页面，已经选择了收入类别。
+2. 目标：选择收入类别为'奖金'。
+3. 观察：在当前屏幕中，'奖金'图标是黑色的，表示已选中。
+4. 决策：点击'奖金'图标以确认选择。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step4_20260302_214936_217276.png" class="screenshot-thumb" alt="step 4" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 5</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 377]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是添加账单页面，已经选择了收入类别。
+2. 目标：选择收入类别为'奖金'。
+3. 观察：在当前屏幕中，'奖金'图标是黑色的，表示已选中。
+4. 决策：点击'奖金'图标以确认选择。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step5_20260302_214944_625578.png" class="screenshot-thumb" alt="step 5" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 6</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [402, 379]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是添加账单页面，已经选择了收入类别为“奖金”。
+2. 目标：选择收入类别为“奖金”。
+3. 观察：在当前界面中，'奖金'图标是黑色的，表示已选中。
+4. 决策：点击'奖金'图标以确认选择收入类别。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step6_20260302_214953_432148.png" class="screenshot-thumb" alt="step 6" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 7</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 377]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是添加账单页面，已经选择了收入类别为“奖金”。
+2. 目标：选择收入类别为“奖金”。
+3. 观察：在当前界面中，'奖金'图标是黑色的，表示已选中。
+4. 决策：点击'奖金'图标以确认选择收入类别。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step7_20260302_215002_645000.png" class="screenshot-thumb" alt="step 7" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 8</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 377]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前界面是添加账单页面，已经选择了收入类别为“奖金”，金额为“0.00”，需要输入备注，请输入金额，请输入金额：请输入金额</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step8_20260302_215011_428629.png" class="screenshot-thumb" alt="step 8" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 9</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 377]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step9_20260302_215020_457898.png" class="screenshot-thumb" alt="step 9" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 10</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 377]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step10_20260302_215107_351278.png" class="screenshot-thumb" alt="step 10" />
+                </div></td>
+                </tr>
+                
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

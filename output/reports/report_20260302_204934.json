@@ -1,0 +1,141 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-02T20:49:34.923069",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC002",
+      "name": "添加一笔收入记录 - 工资",
+      "status": "failed",
+      "message": "连续 3 次操作后屏幕均无变化，判定为操作无效，跳过当前用例",
+      "duration_seconds": 69.51084017753601,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是记账应用的首页，显示了本月支出和收入。\n2. 目标：根据测试用例，下一步是点击页面底部的'添加记账'按钮。\n3. 观察：在当前屏幕中，底部中间有一个'[可点击区域:Image]'，坐标为[499, 910]，这应该是'添加记账'按钮。\n4. 决策：点击该按钮以进入添加记账的界面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step1_20260302_204831_194578.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              750,
+              164
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'添加记账'按钮。\n2. 目标：根据测试用例，下一步是切换到'收入'标签。\n3. 观察：在当前屏幕中，有一个'收入'按钮，坐标为[750, 164]。\n4. 决策：点击'收入'按钮以切换到收入标签。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step2_20260302_204839_138312.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是选择收入类别为'工资'。\n3. 观察：在当前屏幕中，有一个'工资'按钮，坐标为[209, 379]。\n4. 决策：点击'工资'按钮以选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step3_20260302_204848_514847.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是选择收入类别为'工资'。\n3. 观察：在当前屏幕中，有一个'工资'按钮，坐标为[209, 379]。\n4. 决策：点击'工资'按钮以选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step4_20260302_204856_917436.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              229,
+              252
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了收入类别。\n2. 目标：根据测试用例，下一步是输入金额。\n3. 观察：在当前屏幕中，有一个'账单金额'的输入框，当前金额为'￥0.00'。\n4. 决策：点击'账单金额'输入框，准备输入金额。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step5_20260302_204905_481659.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              229,
+              252
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了收入类别。\n2. 目标：根据测试用例，下一步是输入金额。\n3. 观察：在当前屏幕中，有一个输入框，显示当前金额为'￥0.00'。\n4. 决策：点击输入框，准备输入金额。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step6_20260302_204914_405340.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              229,
+              252
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了收入类别。\n2. 目标：根据测试用例，下一步是输入金额。\n3. 观察：在当前屏幕中，金额输入框已经显示，并且金额为'￥0.00'。\n4. 决策：点击金额输入框，准备输入金额。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step7_20260302_204923_211690.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              229,
+              252
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step8_20260302_204932_008803.png"
+        }
+      ]
+    }
+  ]
+}

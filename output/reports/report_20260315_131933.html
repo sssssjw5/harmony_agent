@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>轻账 自动测试报告</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; background: #f5f7fa; color: #333; padding: 24px; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 24px; margin-bottom: 8px; }
+  .meta { color: #666; margin-bottom: 24px; font-size: 14px; }
+
+  .summary { display: flex; gap: 16px; margin-bottom: 24px; }
+  .summary .card { flex: 1; background: #fff; border-radius: 8px; padding: 16px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .summary .card .num { font-size: 32px; font-weight: 700; }
+  .summary .card .label { font-size: 13px; color: #888; margin-top: 4px; }
+  .card.pass .num { color: #22c55e; }
+  .card.fail .num { color: #ef4444; }
+  .card.error .num { color: #f59e0b; }
+  .card.total .num { color: #3b82f6; }
+
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  th { background: #f8fafc; text-align: left; padding: 12px 16px; font-size: 13px; color: #666; border-bottom: 1px solid #e2e8f0; }
+  td { padding: 12px 16px; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+  tr.passed td { border-left: 3px solid #22c55e; }
+  tr.failed td { border-left: 3px solid #ef4444; }
+  tr.error td  { border-left: 3px solid #f59e0b; }
+
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+  .badge.passed { background: #dcfce7; color: #166534; }
+  .badge.failed { background: #fee2e2; color: #991b1b; }
+  .badge.error  { background: #fef3c7; color: #92400e; }
+
+  .message { max-width: 300px; word-break: break-word; }
+
+  .steps-row td { padding: 8px 16px; background: #fafbfc; }
+  .step { padding: 8px 0; border-bottom: 1px dashed #e2e8f0; font-size: 13px; }
+  .step:last-child { border-bottom: none; }
+  .step-status { font-weight: 600; }
+  .step.ok .step-status { color: #22c55e; }
+  .step.err .step-status { color: #ef4444; }
+  .step-action, .step-thinking { color: #555; margin-top: 2px; word-break: break-all; }
+  .screenshot-thumb { display: block; max-width: 200px; margin-top: 6px; border: 1px solid #e2e8f0; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>轻账 自动测试报告</h1>
+  <div class="meta">生成时间: 2026-03-15 13:19:33 &nbsp;|&nbsp; 总耗时: 846.1s</div>
+
+  <div class="summary">
+    <div class="card total"><div class="num">4</div><div class="label">总计</div></div>
+    <div class="card pass"><div class="num">3</div><div class="label">通过</div></div>
+    <div class="card fail"><div class="num">1</div><div class="label">失败</div></div>
+    <div class="card error"><div class="num">0</div><div class="label">错误</div></div>
+    <div class="card"><div class="num">75.0%</div><div class="label">通过率</div></div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>名称</th><th>状态</th><th>耗时</th><th>步数</th><th>信息</th></tr>
+    </thead>
+    <tbody>
+      
+                <tr class="passed">
+                    <td>TC001</td>
+                    <td>添加一笔支出记录 - 医疗</td>
+                    <td><span class="badge passed">PASS</span></td>
+                    <td>225.7s</td>
+                    <td>9</td>
+                    <td class="message">屏幕上显示了新增的医疗类别支出记录，类别为“医疗”，金额为-25.00元（对应支出25元），与预期结果一致。</td>
+                </tr>
+                <tr class="steps-row">
+                    <td colspan="6"><div class="step ok">
+                    <strong>步骤 1</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [499, 910]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是轻账App的主页面，显示本月支出为¥0.00，暂无账单记录。根据测试步骤第1步，需要点击页面底部中间的'添加记账'按钮（+号按钮）。在屏幕底部中间位置可以看到一个黑色的加号图标，其坐标为[499, 910]，这是添加记账的按钮，需要点击它来开始添加新的账单记录。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step1_20260315_130523_266222.png" class="screenshot-thumb" alt="step 1" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 2</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 345]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step2_20260315_130534_399511.png" class="screenshot-thumb" alt="step 2" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 3</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [742, 252]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step3_20260315_130548_278288.png" class="screenshot-thumb" alt="step 3" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 4</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Type", "text": "25"}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step4_20260315_130600_359803.png" class="screenshot-thumb" alt="step 4" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 5</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [895, 902]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step5_20260315_130614_885619.png" class="screenshot-thumb" alt="step 5" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 6</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [494, 931]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step6_20260315_130626_165463.png" class="screenshot-thumb" alt="step 6" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 7</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Back"}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step7_20260315_130802_723848.png" class="screenshot-thumb" alt="step 7" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 8</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Back"}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step8_20260315_130820_777930.png" class="screenshot-thumb" alt="step 8" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 9</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Assert", "expected": "主页面显示了新增的医疗类别支出记录，金额为25元"}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC001_step9_20260315_130835_908521.png" class="screenshot-thumb" alt="step 9" />
+                </div></td>
+                </tr>
+                
+
+                <tr class="passed">
+                    <td>TC002</td>
+                    <td>添加一笔收入记录 - 奖金</td>
+                    <td><span class="badge passed">PASS</span></td>
+                    <td>191.0s</td>
+                    <td>9</td>
+                    <td class="message">屏幕上显示了“奖金”类别的收入记录，金额为+8000.00元，与预期结果中“新增的奖金类别收入记录，金额显示为8000.00元”一致。</td>
+                </tr>
+                <tr class="steps-row">
+                    <td colspan="6"><div class="step ok">
+                    <strong>步骤 1</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [499, 910]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是轻账App的主页面，显示了本月支出和收入情况，以及一条医疗支出记录。根据测试用例的第一步，需要点击页面底部的添加记账按钮（加号按钮）。在屏幕底部中间位置可以看到一个黑色的加号图标，对应的坐标是[499, 910]，这是添加记账的按钮。需要点击这个按钮来开始添加新的记账记录。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step1_20260315_130918_443179.png" class="screenshot-thumb" alt="step 1" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 2</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [750, 167]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是添加账单页面，顶部有"支出"和"收入"两个标签，当前"支出"标签被选中（黑色背景）。根据测试步骤的第2步，需要切换到"收入"标签。在屏幕上可以看到"收入"标签位于右侧，坐标为[750, 167]，需要点击这个标签来切换到收入模式。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step2_20260315_130935_453336.png" class="screenshot-thumb" alt="step 2" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 3</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 377]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是添加账单的收入页面，已经成功切换到收入标签。在分类列表中可以看到"奖金"选项，位于第一行第二个位置。根据测试步骤的第3步，需要点击选择"奖金"图标。从屏幕上可以看到"奖金"对应的坐标是[403, 377]，需要点击这个位置来选择奖金分类。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step3_20260315_130950_931093.png" class="screenshot-thumb" alt="step 3" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 4</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Type", "text": "8000", "element": [742, 252]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是添加账单的收入页面，已经选择了"奖金"分类（可以看到奖金图标被选中，显示为黑色背景）。根据测试步骤的第4步，需要在账单金额输入区域输入8000。屏幕上显示"￥0.00"的输入框，对应的坐标是[742, 252]，需要在这个输入框中输入金额8000。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step4_20260315_131012_910925.png" class="screenshot-thumb" alt="step 4" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 5</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [873, 902]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是添加账单页面，已经成功输入了金额8000，并且键盘仍然显示在屏幕上。根据测试步骤的第5步，需要点击键盘上的'完成'按钮来收起键盘。从屏幕截图中可以看到，键盘右下角有"完成"按钮，对应的坐标是[873, 902]，需要点击这个按钮来收起键盘。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step5_20260315_131031_771897.png" class="screenshot-thumb" alt="step 5" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 6</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [494, 931]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是添加账单页面，已经完成了金额输入和分类选择，键盘也已经收起。根据测试步骤的第6步，需要点击"保存"按钮来保存这笔收入记录。在屏幕底部可以看到"保存"按钮，对应的坐标是[494, 931]，需要点击这个按钮来完成保存操作。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step6_20260315_131049_978723.png" class="screenshot-thumb" alt="step 6" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 7</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Back"}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是添加账单页面，并且显示了"保存成功"的提示，说明之前的保存操作已经完成。根据测试用例的预期结果，需要返回主页面并验证新增的奖金收入记录是否显示。现在需要先返回到主页面，所以下一步应该执行返回操作。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step7_20260315_131111_064861.png" class="screenshot-thumb" alt="step 7" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 8</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Back"}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是"添加账单"页面，而不是主页面，说明上一步的返回操作没有成功返回到主页面。根据测试用例的预期结果，我们需要返回主页面来验证新增的奖金收入记录是否显示。需要再次执行返回操作来回到主页面。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step8_20260315_131131_963809.png" class="screenshot-thumb" alt="step 8" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 9</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Assert", "expected": "主页面显示了新增的奖金类别收入记录，金额显示为8000.00元"}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是轻账App的主页面，可以看到主页面已经显示了新增的奖金收入记录，金额为8000.00元，符合测试用例的预期结果。现在需要执行断言操作来验证这个结果。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step9_20260315_131152_753022.png" class="screenshot-thumb" alt="step 9" />
+                </div></td>
+                </tr>
+                
+
+                <tr class="passed">
+                    <td>TC003</td>
+                    <td>添加支出记录 - 交通</td>
+                    <td><span class="badge passed">PASS</span></td>
+                    <td>269.5s</td>
+                    <td>8</td>
+                    <td class="message">屏幕上显示了交通类别的支出记录，金额为-15.00元（对应15元支出），类别和金额均与预期一致。</td>
+                </tr>
+                <tr class="steps-row">
+                    <td colspan="6"><div class="step ok">
+                    <strong>步骤 1</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [499, 910]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是轻账App的主页面，显示了本月支出、收入以及两条记录（医疗支出和奖金收入）。根据测试用例的第一步，需要点击页面底部的添加记账按钮（加号按钮）。在屏幕底部中间位置可以看到一个黑色的加号图标，其参考坐标为[499, 910]，这正是需要点击的添加记账按钮。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step1_20260315_131231_632073.png" class="screenshot-thumb" alt="step 1" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 2</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [596, 377]}</div>
+                    <div class="step-thinking">思考: 当前界面显示的是"添加账单"页面，顶部有"支出"和"收入"两个选项卡，其中"支出"选项卡已被选中（显示为黑色背景），这表明当前已经处于支出页面标签，符合测试步骤的第2步要求。接下来需要执行第3步：在分类列表中点击选择"交通"图标。在屏幕上可以看到交通分类选项，其坐标为[596, 377]。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step2_20260315_131253_783430.png" class="screenshot-thumb" alt="step 2" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 3</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Type", "text": "15", "element": [742, 252]}</div>
+                    <div class="step-thinking">思考: 当前界面显示的是"添加账单"页面，已经成功选择了"交通"分类（可以看到交通图标被选中，显示为黑色背景）。接下来需要执行第4步：在账单金额输入区域输入金额15。屏幕上显示"￥0.00"的输入框，其坐标为[742, 252]，需要在这个输入框中输入15。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step3_20260315_131310_462257.png" class="screenshot-thumb" alt="step 3" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 4</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [873, 904]}</div>
+                    <div class="step-thinking">思考: 当前界面显示的是"添加账单"页面，已经成功输入了金额15，并且键盘仍然处于展开状态。根据测试步骤的第5步，需要点击键盘上的"完成"按钮来收起键盘。在屏幕底部的键盘区域，可以看到右下角有一个"完成"按钮，需要点击它来收起键盘。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step4_20260315_131327_870822.png" class="screenshot-thumb" alt="step 4" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 5</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [494, 931]}</div>
+                    <div class="step-thinking">思考: 当前界面显示的是"添加账单"页面，已经完成了金额输入并收起了键盘，现在需要执行第6步：点击"保存"按钮来保存这条交通类别的支出记录。屏幕底部有一个黑色的"保存"按钮，其坐标为[494, 931]。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step5_20260315_131346_771964.png" class="screenshot-thumb" alt="step 5" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 6</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Back"}</div>
+                    <div class="step-thinking">思考: 当前界面显示的是"添加账单"页面，并且有"保存成功"的提示，但根据预期结果，需要返回主页面查看新增的交通支出记录。因此需要点击左上角的返回按钮或使用Back操作返回主页面。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step6_20260315_131435_172496.png" class="screenshot-thumb" alt="step 6" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 7</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Back"}</div>
+                    <div class="step-thinking">思考: 当前界面显示的是"添加账单"页面，虽然已经执行了Back操作，但界面没有返回到主页面，仍然停留在添加账单页面。根据测试用例的预期结果，需要返回主页面查看新增的交通支出记录，因此需要再次执行返回操作。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step7_20260315_131458_387717.png" class="screenshot-thumb" alt="step 7" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 8</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Assert", "expected": "主页面显示新增的交通类别支出记录，金额为15元"}</div>
+                    <div class="step-thinking">思考: 当前界面显示的是主页面，可以看到新增的交通类别支出记录，金额为-15.00元，符合预期结果。现在需要使用Assert动作验证这个结果。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC003_step8_20260315_131628_838049.png" class="screenshot-thumb" alt="step 8" />
+                </div></td>
+                </tr>
+                
+
+                <tr class="failed">
+                    <td>TC004</td>
+                    <td>添加支出记录并填写备注</td>
+                    <td><span class="badge failed">FAIL</span></td>
+                    <td>159.8s</td>
+                    <td>9</td>
+                    <td class="message">截图显示的是“添加账单”页面，底部有“保存成功”提示，但未显示主页面；当前添加页面的账单金额为¥0.00（非199.9元），类别为“餐饮”（非购物类别），备注栏显示“请输入备注”（非“买了一件衣服”），因此不符合预期结果。</td>
+                </tr>
+                <tr class="steps-row">
+                    <td colspan="6"><div class="step ok">
+                    <strong>步骤 1</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [499, 910]}</div>
+                    <div class="step-thinking">思考: 当前屏幕显示的是轻账应用的主页面，显示了本月支出、收入以及几条记账记录。根据测试用例的第一步，需要点击页面底部的添加记账按钮（+号按钮）。在屏幕底部中间位置可以看到一个黑色的加号按钮，其坐标为[499, 910]，这是添加记账的入口。需要点击这个按钮来开始添加新的支出记录。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step1_20260315_131709_352721.png" class="screenshot-thumb" alt="step 1" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 2</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [403, 560]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step2_20260315_131726_371317.png" class="screenshot-thumb" alt="step 2" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 3</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Type", "text": "199.9", "element": [742, 252]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step3_20260315_131742_854583.png" class="screenshot-thumb" alt="step 3" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 4</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [873, 904]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step4_20260315_131757_875071.png" class="screenshot-thumb" alt="step 4" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 5</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [681, 773]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step5_20260315_131810_428895.png" class="screenshot-thumb" alt="step 5" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 6</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Type", "text": "买了一件衣服"}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step6_20260315_131824_888578.png" class="screenshot-thumb" alt="step 6" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 7</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [915, 904]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step7_20260315_131840_204131.png" class="screenshot-thumb" alt="step 7" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 8</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [494, 931]}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step8_20260315_131852_545055.png" class="screenshot-thumb" alt="step 8" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 9</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Assert", "expected": "主页面显示新增的购物类别支出记录，金额为199.9元，备注显示'买了一件衣服'"}</div>
+                    <div class="step-thinking">思考: </div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC004_step9_20260315_131917_256805.png" class="screenshot-thumb" alt="step 9" />
+                </div></td>
+                </tr>
+                
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

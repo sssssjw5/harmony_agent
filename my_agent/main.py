@@ -36,7 +36,7 @@ def main():
         default="https://open.bigmodel.cn/api/paas/v4",
         help="GLM API base URL",
     )
-    parser.add_argument("--model", type=str, default="glm-4v-plus", help="模型名称")
+    parser.add_argument("--model", type=str, default="glm-4.6v", help="模型名称")
     parser.add_argument("--device-id", type=str, default=None, help="HDC 设备 ID")
     parser.add_argument("--max-steps", type=int, default=50, help="每个测试用例最大步数")
     parser.add_argument(

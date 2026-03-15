@@ -1,0 +1,108 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-02T13:48:55.403755",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "failed",
+      "message": "无法解析动作: do(action=\"Tap\", element=[402, 379]",
+      "duration_seconds": 42.66507816314697,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前界面是记账App的主页面，需要点击底部中间的'添加记账'按钮（通常是 '+' 号按钮）来新增一笔支出记录。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260302_134818_051159.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              332
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要选择支出类别。根据测试步骤，下一步是选择支出类别为'医疗'。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260302_134824_895112.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "2",
+            "element": [
+              499,
+              931
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要输入账单金额。根据测试步骤，下一步是点击键盘上的'2'按钮。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260302_134832_169981.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              402,
+              345
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要选择支出类别。根据测试步骤，下一步是选择支出类别为'医疗'。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step4_20260302_134839_633513.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              402,
+              345
+            ]
+          },
+          "thinking": "当前界面是添加账单页面，需要选择支出类别。根据测试步骤，下一步是选择支出类别为'医疗'。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step5_20260302_134847_150016.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "test_fail",
+            "reason": "无法解析动作: do(action=\"Tap\", element=[402, 379]"
+          },
+          "thinking": "当前界面是添加账单页面，需要选择支出类别。根据测试步骤，下一步是选择支出类别为'医疗'。",
+          "success": false,
+          "message": "无法解析动作: do(action=\"Tap\", element=[402, 379]",
+          "screenshot_path": "output/screenshots/TC001_step6_20260302_134855_402751.png"
+        }
+      ]
+    }
+  ]
+}

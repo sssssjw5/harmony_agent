@@ -1,0 +1,171 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-02T21:51:12.081672",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 0,
+    "errors": 1
+  },
+  "results": [
+    {
+      "id": "TC002",
+      "name": "添加一笔收入记录 - 奖金",
+      "status": "error",
+      "message": "模型调用失败: Error code: 400 - {'error': {'code': '1210', 'message': 'API 调用参数有误，请检查文档。Input validation error: `inputs` tokens + `max_new_tokens` must be <= 16384. Given: 17212 `inputs` tokens and 2048 `max_new_tokens`'}}",
+      "duration_seconds": 128.13076376914978,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是记账App的主页面，需要点击页面底部的'添加记账'按钮。\n2. 目标：找到并点击页面底部的'添加记账'按钮。\n3. 观察：在当前屏幕中，底部中间有一个'[可点击区域:Image]'，坐标为[499, 910]，应该是'添加记账'按钮。\n4. 决策：点击该按钮以进入记账添加界面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step1_20260302_214911_042940.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              750,
+              164
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是添加账单页面，已经点击了'添加记账'按钮。\n2. 目标：切换到'收入'标签，选择收入类别为'奖金'。\n3. 观察：在当前屏幕中，'收入'标签是灰色的，需要点击'收入'标签。\n4. 决策：点击'收入'标签以切换到收入类别选择。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step2_20260302_214918_957132.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是添加账单页面，已经点击了'收入'标签。\n2. 目标：选择收入类别为'奖金'。\n3. 观察：在当前屏幕中，'奖金'图标是黑色的，表示已选中。\n4. 决策：点击'奖金'图标以确认选择。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step3_20260302_214926_907653.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是添加账单页面，已经选择了收入类别。\n2. 目标：选择收入类别为'奖金'。\n3. 观察：在当前屏幕中，'奖金'图标是黑色的，表示已选中。\n4. 决策：点击'奖金'图标以确认选择。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step4_20260302_214936_217276.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是添加账单页面，已经选择了收入类别。\n2. 目标：选择收入类别为'奖金'。\n3. 观察：在当前屏幕中，'奖金'图标是黑色的，表示已选中。\n4. 决策：点击'奖金'图标以确认选择。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step5_20260302_214944_625578.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              402,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是添加账单页面，已经选择了收入类别为“奖金”。\n2. 目标：选择收入类别为“奖金”。\n3. 观察：在当前界面中，'奖金'图标是黑色的，表示已选中。\n4. 决策：点击'奖金'图标以确认选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step6_20260302_214953_432148.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是添加账单页面，已经选择了收入类别为“奖金”。\n2. 目标：选择收入类别为“奖金”。\n3. 观察：在当前界面中，'奖金'图标是黑色的，表示已选中。\n4. 决策：点击'奖金'图标以确认选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step7_20260302_215002_645000.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "1. 回顾：当前界面是添加账单页面，已经选择了收入类别为“奖金”，金额为“0.00”，需要输入备注，请输入金额，请输入金额：请输入金额",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step8_20260302_215011_428629.png"
+        },
+        {
+          "index": 9,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step9_20260302_215020_457898.png"
+        },
+        {
+          "index": 10,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step10_20260302_215107_351278.png"
+        }
+      ]
+    }
+  ]
+}

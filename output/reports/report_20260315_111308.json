@@ -1,0 +1,20 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-15T11:13:08.739380",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 0,
+    "errors": 1
+  },
+  "results": [
+    {
+      "id": "TC002",
+      "name": "添加一笔收入记录 - 奖金",
+      "status": "error",
+      "message": "模型调用失败: Error code: 429 - {'error': {'code': '1113', 'message': '余额不足或无可用资源包,请充值。'}}",
+      "duration_seconds": 9.684522867202759,
+      "steps": []
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>轻账 自动测试报告</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; background: #f5f7fa; color: #333; padding: 24px; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 24px; margin-bottom: 8px; }
+  .meta { color: #666; margin-bottom: 24px; font-size: 14px; }
+
+  .summary { display: flex; gap: 16px; margin-bottom: 24px; }
+  .summary .card { flex: 1; background: #fff; border-radius: 8px; padding: 16px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .summary .card .num { font-size: 32px; font-weight: 700; }
+  .summary .card .label { font-size: 13px; color: #888; margin-top: 4px; }
+  .card.pass .num { color: #22c55e; }
+  .card.fail .num { color: #ef4444; }
+  .card.error .num { color: #f59e0b; }
+  .card.total .num { color: #3b82f6; }
+
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  th { background: #f8fafc; text-align: left; padding: 12px 16px; font-size: 13px; color: #666; border-bottom: 1px solid #e2e8f0; }
+  td { padding: 12px 16px; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+  tr.passed td { border-left: 3px solid #22c55e; }
+  tr.failed td { border-left: 3px solid #ef4444; }
+  tr.error td  { border-left: 3px solid #f59e0b; }
+
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+  .badge.passed { background: #dcfce7; color: #166534; }
+  .badge.failed { background: #fee2e2; color: #991b1b; }
+  .badge.error  { background: #fef3c7; color: #92400e; }
+
+  .message { max-width: 300px; word-break: break-word; }
+
+  .steps-row td { padding: 8px 16px; background: #fafbfc; }
+  .step { padding: 8px 0; border-bottom: 1px dashed #e2e8f0; font-size: 13px; }
+  .step:last-child { border-bottom: none; }
+  .step-status { font-weight: 600; }
+  .step.ok .step-status { color: #22c55e; }
+  .step.err .step-status { color: #ef4444; }
+  .step-action, .step-thinking { color: #555; margin-top: 2px; word-break: break-all; }
+  .screenshot-thumb { display: block; max-width: 200px; margin-top: 6px; border: 1px solid #e2e8f0; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>轻账 自动测试报告</h1>
+  <div class="meta">生成时间: 2026-03-02 21:47:15 &nbsp;|&nbsp; 总耗时: 110.9s</div>
+
+  <div class="summary">
+    <div class="card total"><div class="num">1</div><div class="label">总计</div></div>
+    <div class="card pass"><div class="num">0</div><div class="label">通过</div></div>
+    <div class="card fail"><div class="num">1</div><div class="label">失败</div></div>
+    <div class="card error"><div class="num">0</div><div class="label">错误</div></div>
+    <div class="card"><div class="num">0.0%</div><div class="label">通过率</div></div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>名称</th><th>状态</th><th>耗时</th><th>步数</th><th>信息</th></tr>
+    </thead>
+    <tbody>
+      
+                <tr class="failed">
+                    <td>TC002</td>
+                    <td>添加一笔收入记录 - 工资</td>
+                    <td><span class="badge failed">FAIL</span></td>
+                    <td>110.9s</td>
+                    <td>8</td>
+                    <td class="message">无法解析动作: do(action="Tap", element=[499, 910]) 2. do(action="Tap", element=[229, 252]) 3. do(action="Tap", element=[499, 910]) 4. do(action="Tap", element=[499, 931]) 5. do(action="Tap", element=[499, 931]) 6. do(action="Tap", element=[790, 931]) 7. do(action="Tap", element=[790, 931]) 8. do(action="Tap", element=[790, 931]) 9. do(action="Tap", element=[790, 931]) 10. do(action="Tap", element=[790, 931]) 11. do(action="Tap", element=[790, 931]) 12. do(action="Tap", element=[790, 931]) 13. do(action="Tap", element=[790, 931]) 14. do(action="Tap", element=[790, 931]) 15. do(action="Tap", element=[790, 931]) 16. do(action="Tap", element=[790, 931]) 17. do(action="Tap", element=[790, 931]) 18. do(action="Tap", element=[790, 931]) 19. do(action="Tap", element=[790, 931]) 20. do(action="Tap", element=[790, 931]) 21. do(action="Tap", element=[790, 931]) 22. do(action="Tap", element=[790, 931]) 23. do(action="Tap", element=[790, 931]) 24. do(action="Tap", element=[790, 931]) 25. do(action="Tap", element=[790, 931]) 26. do(action="Tap", element=[790, 931]) 27. do(action="Tap", element=[790, 931]) 28. do(action="Tap", element=[790, 931]) 29. do(action="Tap", element=[790, 931]) 30. do(action="Tap", element=[790, 931]) 31. do(action="Tap", element=[790, 931]) 32. do(action="Tap", element=[790, 931]) 33. do(action="Tap", element=[790, 931]) 34. do(action="Tap", element=[790, 931]) 35. do(action="Tap", element=[790, 931]) 36. do(action="Tap", element=[790, 931]) 37. do(action="Tap", element=[790, 931]) 38. do(action="Tap", element=[790, 931]) 39. do(action="Tap", element=[790, 931]) 40. do(action="Tap", element=[790, 931]) 41. do(action="Tap", element=[790, 931]) 42. do(action="Tap", element=[790, 931]) 43. do(action="Tap", element=[790, 931]) 44. do(action="Tap", element=[790, 931]) 45. do(action="Tap", element=[790, 931]) 46. do(action="Tap", element=[790, 931]) 47. do(action="Tap", element=[790, 931]) 48. do(action="Tap", element=[790, 931]) 49. do(action="Tap", element=[790, 931]) 50. do(action="Tap", element=[790, 931]) 51. do(action="Tap", element=[790, 931]) 52. do(action="Tap", element=[790, 931]) 53. do(action="Tap", element=[790, 931]) 54. do(action="Tap", element=[790, 931]) 55. do(action="Tap", element=[790, 931]) 56. do(action="Tap", element=[790, 931]) 57. do(action="Tap", element=[790, 931]) 58. do(action="Tap", element=[790, 931]) 59. do(action="Tap", element=[790, 931]) 60. do(action="Tap", element=[790, 931]) 61. do(action="Tap", element=[790, 931]) 62. do(action="Tap", element=[790, 931]) 63. do(action="Tap", element=[790, 931]) 64. do(action="Tap", element=[790, 931]) 65. do(action="Tap", element=[790, 931]) 66. do(action="Tap", element=[790, 931]) 67. do(action="Tap", element=[790, 931]) 68. do(action="Tap", element=[790, 931]) 69. do(action="Tap", element=[790, 931]) 70. do(action="Tap", element=[790, 931]) 71. do(action="Tap", element=[790, 931]) 72. do(action="Tap", element=[790, 931]) 74. do(action="Tap", element=[790, 931]) 75. do(action="Tap", element=[790, 931]) 76. do(action="Tap", element=[790, 931]) 77. do(action="Tap", element=[790, 931]) 78. do(action="Tap", element=[790, 931]) 79. do(action="Tap", element=[790, 931]) 80. do(action="Tap", element=[790, 931]) 81. do(action="Tap", element=[790, 931]) 82. do(action="Tap", element=[790, 931]) 83. do(action="Tap", element=[790, 931]) 84. do(action="Tap", element=[790, 931]) 85. do(action="Tap", element=[790, 931]) 86. do(action="Tap", element=[790, 931]) 87. do(action="Tap", element=[790, 931]) 88. do(action="Tap", element=[790, 931]) 89. do(action="Tap", element=[790, 931]) 90, 931. do(action="Tap", element=[790, 931]) 90, 931]) 90. do(action="Tap", element=[790, 931]) 91. do(action="Tap", element=[790, 931]) 92. do(action="Tap", element=[790, 931]) 93. do(action="Tap", element=[790, 931]) 94. do(action="Tap", element=[790, 931]) 95. do(action="Tap", element=[790, 931]) 96. do(action="Tap", element=[790, 931]) 97. do(action="Tap", element=[790, 931]) 98. do(action="Tap", element=[790, 931]) 99. do(action="Tap", element=[790, 931]) 100. do(action="Tap", element=[790, 931]) 101. do(action="Tap", element=[790, 931]) 102. do(action="Tap", element=[790, 931]) 103. do(action="Tap", element=[790, 931]) 104. do(action="Tap", element=[790, 931]) 105. do(action="Tap", element=[790, 931]) 106. do(action="Tap", element=[790, 931]) 107. do(action="Tap", element=[790, 931]) 108. do(action="Tap", element=[790, 931]) 109. do(action="Tap", element=[790, 931]) 110. do(action="Tap", element=[790, 931]) 111. do(action="Tap", element=[790, 931]) 112. do(action="Tap", element=[790, 931]) 113. do(action="Tap", element=[790, 931]) 114. do(action="Tap", element=[790, 931]) 115. do(action="Tap", element=[790, 931]) 116. do(action="Tap", element=[790, 931]) 117. do(action="Tap", element=[790, 931]) 118. do(action="Tap", element=[790, 931]) 119. do(action="</td>
+                </tr>
+                <tr class="steps-row">
+                    <td colspan="6"><div class="step ok">
+                    <strong>步骤 1</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [499, 910]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是记账应用的主页面，没有显示任何记账记录。
+2. 目标：根据测试用例，下一步是点击页面底部的'添加记账'按钮。
+3. 观察：在当前屏幕中，底部中间有一个'[可点击区域:Image]'，坐标为[499, 910]，这应该是'添加记账'按钮。
+4. 决策：点击该按钮以进入添加记账的界面。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step1_20260302_214531_096099.png" class="screenshot-thumb" alt="step 1" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 2</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [750, 164]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'添加记账'按钮。
+2. 目标：根据测试用例，下一步是切换到'收入'标签。
+3. 观察：在当前屏幕中，有一个'收入'按钮，坐标为[750, 164]。
+4. 决策：点击'收入'按钮以切换到收入界面。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step2_20260302_214540_103753.png" class="screenshot-thumb" alt="step 2" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 3</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [209, 379]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。
+2. 目标：根据测试用例，下一步是选择收入类别为'工资'。
+3. 观察：在当前屏幕中，有一个'工资'按钮，坐标为[209, 379]。
+4. 决策：点击'工资'按钮以选择收入类别。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step3_20260302_214548_570482.png" class="screenshot-thumb" alt="step 3" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 4</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [209, 379]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。
+2. 目标：根据测试用例，下一步是选择收入类别为'工资'。
+3. 观察：在当前屏幕中，有一个'工资'按钮，坐标为[209, 379]。
+4. 决策：点击'工资'按钮以选择收入类别。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step4_20260302_214556_996608.png" class="screenshot-thumb" alt="step 4" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 5</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [229, 379]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了收入类别。
+2. 目标：根据测试用例，下一步是输入金额8000。
+3. 观察：在当前屏幕中，有一个账单金额输入框，当前金额为0.00。
+4. 决策：点击账单金额输入框，准备输入金额。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step5_20260302_214607_206802.png" class="screenshot-thumb" alt="step 5" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 6</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [229, 252]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了收入类别。
+2. 目标：根据测试用例，下一步是输入金额8000。
+3. 观察：在当前屏幕中，有一个账单金额输入框，当前金额为0.00。
+4. 决策：点击账单金额输入框，准备输入金额。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step6_20260302_214619_169645.png" class="screenshot-thumb" alt="step 6" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 7</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [229, 252]}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了收入类别。
+2. 目标：根据测试用例，下一步是输入金额8000。
+3. 观察：在当前屏幕中，账单金额输入框已经处于激活状态，可以输入。
+4. 决策：点击账单金额输入框，准备输入金额8000。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step7_20260302_214628_990425.png" class="screenshot-thumb" alt="step 7" />
+                </div>
+<div class="step err">
+                    <strong>步骤 8</strong>
+                    <span class="step-status">[ERR]</span>
+                    <div class="step-action">动作: {"_metadata": "test_fail", "reason": "无法解析动作: do(action=\"Tap\", element=[499, 910]) 2. do(action=\"Tap\", element=[229, 252]) 3. do(action=\"Tap\", element=[499, 910]) 4. do(action=\"Tap\", element=[499, 931]) 5. do(action=\"Tap\", element=[499, 931]) 6. do(action=\"Tap\", element=[790, 931]) 7. do(action=\"Tap\", element=[790, 931]) 8. do(action=\"Tap\", element=[790, 931]) 9. do(action=\"Tap\", element=[790, 931]) 10. do(action=\"Tap\", element=[790, 931]) 11. do(action=\"Tap\", element=[790, 931]) 12. do(action=\"Tap\", element=[790, 931]) 13. do(action=\"Tap\", element=[790, 931]) 14. do(action=\"Tap\", element=[790, 931]) 15. do(action=\"Tap\", element=[790, 931]) 16. do(action=\"Tap\", element=[790, 931]) 17. do(action=\"Tap\", element=[790, 931]) 18. do(action=\"Tap\", element=[790, 931]) 19. do(action=\"Tap\", element=[790, 931]) 20. do(action=\"Tap\", element=[790, 931]) 21. do(action=\"Tap\", element=[790, 931]) 22. do(action=\"Tap\", element=[790, 931]) 23. do(action=\"Tap\", element=[790, 931]) 24. do(action=\"Tap\", element=[790, 931]) 25. do(action=\"Tap\", element=[790, 931]) 26. do(action=\"Tap\", element=[790, 931]) 27. do(action=\"Tap\", element=[790, 931]) 28. do(action=\"Tap\", element=[790, 931]) 29. do(action=\"Tap\", element=[790, 931]) 30. do(action=\"Tap\", element=[790, 931]) 31. do(action=\"Tap\", element=[790, 931]) 32. do(action=\"Tap\", element=[790, 931]) 33. do(action=\"Tap\", element=[790, 931]) 34. do(action=\"Tap\", element=[790, 931]) 35. do(action=\"Tap\", element=[790, 931]) 36. do(action=\"Tap\", element=[790, 931]) 37. do(action=\"Tap\", element=[790, 931]) 38. do(action=\"Tap\", element=[790, 931]) 39. do(action=\"Tap\", element=[790, 931]) 40. do(action=\"Tap\", element=[790, 931]) 41. do(action=\"Tap\", element=[790, 931]) 42. do(action=\"Tap\", element=[790, 931]) 43. do(action=\"Tap\", element=[790, 931]) 44. do(action=\"Tap\", element=[790, 931]) 45. do(action=\"Tap\", element=[790, 931]) 46. do(action=\"Tap\", element=[790, 931]) 47. do(action=\"Tap\", element=[790, 931]) 48. do(action=\"Tap\", element=[790, 931]) 49. do(action=\"Tap\", element=[790, 931]) 50. do(action=\"Tap\", element=[790, 931]) 51. do(action=\"Tap\", element=[790, 931]) 52. do(action=\"Tap\", element=[790, 931]) 53. do(action=\"Tap\", element=[790, 931]) 54. do(action=\"Tap\", element=[790, 931]) 55. do(action=\"Tap\", element=[790, 931]) 56. do(action=\"Tap\", element=[790, 931]) 57. do(action=\"Tap\", element=[790, 931]) 58. do(action=\"Tap\", element=[790, 931]) 59. do(action=\"Tap\", element=[790, 931]) 60. do(action=\"Tap\", element=[790, 931]) 61. do(action=\"Tap\", element=[790, 931]) 62. do(action=\"Tap\", element=[790, 931]) 63. do(action=\"Tap\", element=[790, 931]) 64. do(action=\"Tap\", element=[790, 931]) 65. do(action=\"Tap\", element=[790, 931]) 66. do(action=\"Tap\", element=[790, 931]) 67. do(action=\"Tap\", element=[790, 931]) 68. do(action=\"Tap\", element=[790, 931]) 69. do(action=\"Tap\", element=[790, 931]) 70. do(action=\"Tap\", element=[790, 931]) 71. do(action=\"Tap\", element=[790, 931]) 72. do(action=\"Tap\", element=[790, 931]) 74. do(action=\"Tap\", element=[790, 931]) 75. do(action=\"Tap\", element=[790, 931]) 76. do(action=\"Tap\", element=[790, 931]) 77. do(action=\"Tap\", element=[790, 931]) 78. do(action=\"Tap\", element=[790, 931]) 79. do(action=\"Tap\", element=[790, 931]) 80. do(action=\"Tap\", element=[790, 931]) 81. do(action=\"Tap\", element=[790, 931]) 82. do(action=\"Tap\", element=[790, 931]) 83. do(action=\"Tap\", element=[790, 931]) 84. do(action=\"Tap\", element=[790, 931]) 85. do(action=\"Tap\", element=[790, 931]) 86. do(action=\"Tap\", element=[790, 931]) 87. do(action=\"Tap\", element=[790, 931]) 88. do(action=\"Tap\", element=[790, 931]) 89. do(action=\"Tap\", element=[790, 931]) 90, 931. do(action=\"Tap\", element=[790, 931]) 90, 931]) 90. do(action=\"Tap\", element=[790, 931]) 91. do(action=\"Tap\", element=[790, 931]) 92. do(action=\"Tap\", element=[790, 931]) 93. do(action=\"Tap\", element=[790, 931]) 94. do(action=\"Tap\", element=[790, 931]) 95. do(action=\"Tap\", element=[790, 931]) 96. do(action=\"Tap\", element=[790, 931]) 97. do(action=\"Tap\", element=[790, 931]) 98. do(action=\"Tap\", element=[790, 931]) 99. do(action=\"Tap\", element=[790, 931]) 100. do(action=\"Tap\", element=[790, 931]) 101. do(action=\"Tap\", element=[790, 931]) 102. do(action=\"Tap\", element=[790, 931]) 103. do(action=\"Tap\", element=[790, 931]) 104. do(action=\"Tap\", element=[790, 931]) 105. do(action=\"Tap\", element=[790, 931]) 106. do(action=\"Tap\", element=[790, 931]) 107. do(action=\"Tap\", element=[790, 931]) 108. do(action=\"Tap\", element=[790, 931]) 109. do(action=\"Tap\", element=[790, 931]) 110. do(action=\"Tap\", element=[790, 931]) 111. do(action=\"Tap\", element=[790, 931]) 112. do(action=\"Tap\", element=[790, 931]) 113. do(action=\"Tap\", element=[790, 931]) 114. do(action=\"Tap\", element=[790, 931]) 115. do(action=\"Tap\", element=[790, 931]) 116. do(action=\"Tap\", element=[790, 931]) 117. do(action=\"Tap\", element=[790, 931]) 118. do(action=\"Tap\", element=[790, 931]) 119. do(action=\""}</div>
+                    <div class="step-thinking">思考: 1. 回顾：当前屏幕显示的是添加账单的界面，已经成功执行过的历史操作如下：
+1.</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC002_step8_20260302_214715_652690.png" class="screenshot-thumb" alt="step 8" />
+                </div></td>
+                </tr>
+                
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

@@ -1,0 +1,112 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-02T18:06:31.435225",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC002",
+      "name": "添加一笔收入记录 - 工资",
+      "status": "failed",
+      "message": "连续 3 次操作后屏幕均无变化，判定为操作无效，跳过当前用例",
+      "duration_seconds": 54.52196502685547,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是记账应用的首页，显示了本月支出和收入。\n2. 目标：根据测试用例，下一步是点击页面底部的'添加记账'按钮。\n3. 观察：在当前屏幕中，底部有一个'[可点击区域:Image]'元素，坐标为[499, 910]，这应该是'添加记账'按钮。\n4. 决策：点击该按钮以进入添加记账的界面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step1_20260302_180544_323187.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              750,
+              164
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'添加账单'按钮。\n2. 目标：根据测试用例，下一步是切换到'收入'标签。\n3. 观察：在当前屏幕中，有一个'收入'按钮，坐标为[750, 164]。\n4. 决策：点击'收入'按钮以切换到收入界面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step2_20260302_180552_534326.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是选择收入类别为'工资'。\n3. 观察：在当前屏幕中，有一个'工资'图标，坐标为[209, 379]。\n4. 决策：点击'工资'图标以选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step3_20260302_180600_966999.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "8000",
+            "element": [
+              229,
+              252
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是输入金额 8000。\n3. 观察：在当前屏幕中，有一个金额输入框，坐标为[229, 252]。\n4. 决策：输入金额 8000。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step4_20260302_180609_994972.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是选择收入类别为'工资'。\n3. 观察：在当前屏幕中，有一个图标，坐标为[209, 379]，代表'工资'。\n4. 决策：点击'工资'图标以选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step5_20260302_180619_263146.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了“收入”按钮，准备输入金额。\n2. 目标：根据测试用例，下一步是输入金额 8000。\n3. 观察：在当前屏幕中，有一个账单金额输入框，金额为0.00，需要输入金额。\n4. 决策：点击“工资”图标，因为这是收入类别的图标。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step6_20260302_180628_592606.png"
+        }
+      ]
+    }
+  ]
+}

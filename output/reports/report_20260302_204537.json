@@ -1,0 +1,126 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-02T20:45:37.602079",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC002",
+      "name": "添加一笔收入记录 - 工资",
+      "status": "failed",
+      "message": "连续 3 次操作后屏幕均无变化，判定为操作无效，跳过当前用例",
+      "duration_seconds": 63.55372381210327,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是记账应用的首页，显示了本月支出和收入。\n2. 目标：根据测试用例，下一步是点击页面底部的'添加记账'按钮。\n3. 观察：在当前屏幕中，底部中间有一个'[可点击区域:Image]'，坐标为[499, 910]，这应该是'添加记账'按钮。\n4. 决策：点击该按钮以进入添加记账的界面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step1_20260302_204440_804692.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              750,
+              164
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'添加记账'按钮。\n2. 目标：根据测试用例，下一步是切换到'收入'标签。\n3. 观察：在当前屏幕中，有一个'收入'按钮，坐标为[750, 164]。\n4. 决策：点击'收入'按钮以切换到收入界面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step2_20260302_204449_047644.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是选择收入类别为'工资'。\n3. 观察：在当前屏幕中，有一个'工资'按钮，坐标为[209, 379]。\n4. 决策：点击'工资'按钮以选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step3_20260302_204457_079691.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是选择收入类别为'工资'。\n3. 观察：在当前屏幕中，有一个'工资'按钮，坐标为[209, 379]。\n4. 决策：点击'工资'按钮以选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step4_20260302_204505_693587.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是选择收入类别为'工资'。\n3. 观察：在当前屏幕中，有一个'工资'按钮，坐标为[209, 379]。\n4. 决策：点击'工资'按钮以选择收入类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step5_20260302_204515_814185.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮。\n2. 目标：根据测试用例，下一步是输入金额。\n3. 观察：在当前屏幕中，有一个'账单金额'的输入框，金额为'￥0.00'。\n4. 决策：点击'工资'按钮，因为这是收入类别的图标。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step6_20260302_204524_740746.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              379
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'收入'按钮，并且输入了金额。\n2. 目标：根据测试用例，下一步是输入金额。\n3. 观察：在当前屏幕中，金额输入框已经输入了'8000'。\n4. 决策：根据测试用例，下一步是点击'工资'按钮，因为金额已经输入完成。\n5. 决策：点击'工资'按钮，因为金额已经输入完成。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step7_20260302_204534_680296.png"
+        }
+      ]
+    }
+  ]
+}

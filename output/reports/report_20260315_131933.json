@@ -1,0 +1,534 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-15T13:19:33.153338",
+  "summary": {
+    "total": 4,
+    "passed": 3,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 医疗",
+      "status": "passed",
+      "message": "屏幕上显示了新增的医疗类别支出记录，类别为“医疗”，金额为-25.00元（对应支出25元），与预期结果一致。",
+      "duration_seconds": 225.73882484436035,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前屏幕显示的是轻账App的主页面，显示本月支出为¥0.00，暂无账单记录。根据测试步骤第1步，需要点击页面底部中间的'添加记账'按钮（+号按钮）。在屏幕底部中间位置可以看到一个黑色的加号图标，其坐标为[499, 910]，这是添加记账的按钮，需要点击它来开始添加新的账单记录。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260315_130523_266222.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              345
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260315_130534_399511.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260315_130548_278288.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "25"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step4_20260315_130600_359803.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              895,
+              902
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step5_20260315_130614_885619.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step6_20260315_130626_165463.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step7_20260315_130802_723848.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step8_20260315_130820_777930.png"
+        },
+        {
+          "index": 9,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "主页面显示了新增的医疗类别支出记录，金额为25元"
+          },
+          "thinking": "",
+          "success": true,
+          "message": "主页面显示了新增的医疗类别支出记录，金额为25元",
+          "screenshot_path": "output/screenshots/TC001_step9_20260315_130835_908521.png"
+        }
+      ]
+    },
+    {
+      "id": "TC002",
+      "name": "添加一笔收入记录 - 奖金",
+      "status": "passed",
+      "message": "屏幕上显示了“奖金”类别的收入记录，金额为+8000.00元，与预期结果中“新增的奖金类别收入记录，金额显示为8000.00元”一致。",
+      "duration_seconds": 191.00652813911438,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前屏幕显示的是轻账App的主页面，显示了本月支出和收入情况，以及一条医疗支出记录。根据测试用例的第一步，需要点击页面底部的添加记账按钮（加号按钮）。在屏幕底部中间位置可以看到一个黑色的加号图标，对应的坐标是[499, 910]，这是添加记账的按钮。需要点击这个按钮来开始添加新的记账记录。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step1_20260315_130918_443179.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              750,
+              167
+            ]
+          },
+          "thinking": "当前屏幕显示的是添加账单页面，顶部有\"支出\"和\"收入\"两个标签，当前\"支出\"标签被选中（黑色背景）。根据测试步骤的第2步，需要切换到\"收入\"标签。在屏幕上可以看到\"收入\"标签位于右侧，坐标为[750, 167]，需要点击这个标签来切换到收入模式。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step2_20260315_130935_453336.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "当前屏幕显示的是添加账单的收入页面，已经成功切换到收入标签。在分类列表中可以看到\"奖金\"选项，位于第一行第二个位置。根据测试步骤的第3步，需要点击选择\"奖金\"图标。从屏幕上可以看到\"奖金\"对应的坐标是[403, 377]，需要点击这个位置来选择奖金分类。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step3_20260315_130950_931093.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "8000",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前屏幕显示的是添加账单的收入页面，已经选择了\"奖金\"分类（可以看到奖金图标被选中，显示为黑色背景）。根据测试步骤的第4步，需要在账单金额输入区域输入8000。屏幕上显示\"￥0.00\"的输入框，对应的坐标是[742, 252]，需要在这个输入框中输入金额8000。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step4_20260315_131012_910925.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              873,
+              902
+            ]
+          },
+          "thinking": "当前屏幕显示的是添加账单页面，已经成功输入了金额8000，并且键盘仍然显示在屏幕上。根据测试步骤的第5步，需要点击键盘上的'完成'按钮来收起键盘。从屏幕截图中可以看到，键盘右下角有\"完成\"按钮，对应的坐标是[873, 902]，需要点击这个按钮来收起键盘。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step5_20260315_131031_771897.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "当前屏幕显示的是添加账单页面，已经完成了金额输入和分类选择，键盘也已经收起。根据测试步骤的第6步，需要点击\"保存\"按钮来保存这笔收入记录。在屏幕底部可以看到\"保存\"按钮，对应的坐标是[494, 931]，需要点击这个按钮来完成保存操作。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step6_20260315_131049_978723.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "当前屏幕显示的是添加账单页面，并且显示了\"保存成功\"的提示，说明之前的保存操作已经完成。根据测试用例的预期结果，需要返回主页面并验证新增的奖金收入记录是否显示。现在需要先返回到主页面，所以下一步应该执行返回操作。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step7_20260315_131111_064861.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "当前屏幕显示的是\"添加账单\"页面，而不是主页面，说明上一步的返回操作没有成功返回到主页面。根据测试用例的预期结果，我们需要返回主页面来验证新增的奖金收入记录是否显示。需要再次执行返回操作来回到主页面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC002_step8_20260315_131131_963809.png"
+        },
+        {
+          "index": 9,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "主页面显示了新增的奖金类别收入记录，金额显示为8000.00元"
+          },
+          "thinking": "当前屏幕显示的是轻账App的主页面，可以看到主页面已经显示了新增的奖金收入记录，金额为8000.00元，符合测试用例的预期结果。现在需要执行断言操作来验证这个结果。",
+          "success": true,
+          "message": "主页面显示了新增的奖金类别收入记录，金额显示为8000.00元",
+          "screenshot_path": "output/screenshots/TC002_step9_20260315_131152_753022.png"
+        }
+      ]
+    },
+    {
+      "id": "TC003",
+      "name": "添加支出记录 - 交通",
+      "status": "passed",
+      "message": "屏幕上显示了交通类别的支出记录，金额为-15.00元（对应15元支出），类别和金额均与预期一致。",
+      "duration_seconds": 269.53852105140686,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前屏幕显示的是轻账App的主页面，显示了本月支出、收入以及两条记录（医疗支出和奖金收入）。根据测试用例的第一步，需要点击页面底部的添加记账按钮（加号按钮）。在屏幕底部中间位置可以看到一个黑色的加号图标，其参考坐标为[499, 910]，这正是需要点击的添加记账按钮。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC003_step1_20260315_131231_632073.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              596,
+              377
+            ]
+          },
+          "thinking": "当前界面显示的是\"添加账单\"页面，顶部有\"支出\"和\"收入\"两个选项卡，其中\"支出\"选项卡已被选中（显示为黑色背景），这表明当前已经处于支出页面标签，符合测试步骤的第2步要求。接下来需要执行第3步：在分类列表中点击选择\"交通\"图标。在屏幕上可以看到交通分类选项，其坐标为[596, 377]。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC003_step2_20260315_131253_783430.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "15",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "当前界面显示的是\"添加账单\"页面，已经成功选择了\"交通\"分类（可以看到交通图标被选中，显示为黑色背景）。接下来需要执行第4步：在账单金额输入区域输入金额15。屏幕上显示\"￥0.00\"的输入框，其坐标为[742, 252]，需要在这个输入框中输入15。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC003_step3_20260315_131310_462257.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              873,
+              904
+            ]
+          },
+          "thinking": "当前界面显示的是\"添加账单\"页面，已经成功输入了金额15，并且键盘仍然处于展开状态。根据测试步骤的第5步，需要点击键盘上的\"完成\"按钮来收起键盘。在屏幕底部的键盘区域，可以看到右下角有一个\"完成\"按钮，需要点击它来收起键盘。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC003_step4_20260315_131327_870822.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "当前界面显示的是\"添加账单\"页面，已经完成了金额输入并收起了键盘，现在需要执行第6步：点击\"保存\"按钮来保存这条交通类别的支出记录。屏幕底部有一个黑色的\"保存\"按钮，其坐标为[494, 931]。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC003_step5_20260315_131346_771964.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "当前界面显示的是\"添加账单\"页面，并且有\"保存成功\"的提示，但根据预期结果，需要返回主页面查看新增的交通支出记录。因此需要点击左上角的返回按钮或使用Back操作返回主页面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC003_step6_20260315_131435_172496.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "当前界面显示的是\"添加账单\"页面，虽然已经执行了Back操作，但界面没有返回到主页面，仍然停留在添加账单页面。根据测试用例的预期结果，需要返回主页面查看新增的交通支出记录，因此需要再次执行返回操作。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC003_step7_20260315_131458_387717.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "主页面显示新增的交通类别支出记录，金额为15元"
+          },
+          "thinking": "当前界面显示的是主页面，可以看到新增的交通类别支出记录，金额为-15.00元，符合预期结果。现在需要使用Assert动作验证这个结果。",
+          "success": true,
+          "message": "主页面显示新增的交通类别支出记录，金额为15元",
+          "screenshot_path": "output/screenshots/TC003_step8_20260315_131628_838049.png"
+        }
+      ]
+    },
+    {
+      "id": "TC004",
+      "name": "添加支出记录并填写备注",
+      "status": "failed",
+      "message": "截图显示的是“添加账单”页面，底部有“保存成功”提示，但未显示主页面；当前添加页面的账单金额为¥0.00（非199.9元），类别为“餐饮”（非购物类别），备注栏显示“请输入备注”（非“买了一件衣服”），因此不符合预期结果。",
+      "duration_seconds": 159.81664896011353,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前屏幕显示的是轻账应用的主页面，显示了本月支出、收入以及几条记账记录。根据测试用例的第一步，需要点击页面底部的添加记账按钮（+号按钮）。在屏幕底部中间位置可以看到一个黑色的加号按钮，其坐标为[499, 910]，这是添加记账的入口。需要点击这个按钮来开始添加新的支出记录。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step1_20260315_131709_352721.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              560
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step2_20260315_131726_371317.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "199.9",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step3_20260315_131742_854583.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              873,
+              904
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step4_20260315_131757_875071.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              681,
+              773
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step5_20260315_131810_428895.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "买了一件衣服"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step6_20260315_131824_888578.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              915,
+              904
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step7_20260315_131840_204131.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step8_20260315_131852_545055.png"
+        },
+        {
+          "index": 9,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "主页面显示新增的购物类别支出记录，金额为199.9元，备注显示'买了一件衣服'"
+          },
+          "thinking": "",
+          "success": true,
+          "message": "主页面显示新增的购物类别支出记录，金额为199.9元，备注显示'买了一件衣服'",
+          "screenshot_path": "output/screenshots/TC004_step9_20260315_131917_256805.png"
+        }
+      ]
+    }
+  ]
+}

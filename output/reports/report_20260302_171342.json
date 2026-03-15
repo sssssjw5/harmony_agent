@@ -1,0 +1,138 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-02T17:13:42.787360",
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC001",
+      "name": "添加一笔支出记录 - 餐饮",
+      "status": "failed",
+      "message": "无法解析动作: do(action=\"Tap\", element=[494, 931])\n7. do(action=\"Tap\", element=[494, 931])\n8. do(action=\"Tap\", element=[494, 931])\n9. do(action=\"Tap\", element=[494, 931])",
+      "duration_seconds": 80.40938329696655,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是记账应用的主页面，没有账单记录。\n2. 目标：根据测试用例，下一步是点击页面底部中间的'添加记账'按钮。\n3. 观察：在当前屏幕中，底部中间有一个'[可点击区域:Image]'，坐标为[499, 910]，这应该是'添加记账'按钮。\n4. 决策：点击该按钮以进入添加账单的界面。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step1_20260302_171228_782638.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              377
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经点击了'添加记账'按钮。\n2. 目标：根据测试用例，下一步是选择支出类别，点击'医疗'图标。\n3. 观察：在当前屏幕中，'医疗'图标位于坐标[403, 377]。\n4. 决策：点击'医疗'图标以选择支出类别。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step2_20260302_171237_325475.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "25",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了支出类别为'医疗'。\n2. 目标：根据测试用例，下一步是输入账单金额，输入金额25。\n3. 观察：在当前屏幕中，账单金额输入框位于坐标[742, 252]。\n4. 决策：在账单金额输入框中输入金额25。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step3_20260302_171246_081926.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经输入了账单金额25。\n2. 目标：根据测试用例，下一步是点击'保存'按钮以保存账单。\n3. 观察：在当前屏幕中，'保存'按钮位于坐标[494, 931]。\n4. 决策：点击'保存'按钮以保存账单。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step4_20260302_171258_500881.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了支出类别为'医疗'，并输入了金额'25'。\n2. 目标：根据测试用例，下一步是点击'保存'按钮以保存账单。\n3. 观察：在当前屏幕中，'保存'按钮位于屏幕的右下角，并且是唯一可点击的选项。\n4. 决策：点击'保存'按钮以保存账单。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step5_20260302_171308_006002.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了支出类别为'医疗'，并输入了金额'25'。\n2. 目标：根据测试用例，下一步是点击'保存'按钮以保存账单。\n3. 观察：在当前屏幕中，'保存'按钮位于屏幕的右下角，并且是唯一可点击的选项。\n4. 决策：点击'保存'按钮以保存账单。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step6_20260302_171318_257160.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了支出类别为'医疗'，并且输入了金额'25'。\n2. 目标：根据测试用例，下一步是点击'保存'按钮以保存账单。\n3. 观察：在当前屏幕中，'保存'按钮位于屏幕的右下角，并且是唯一一个可点击的按钮。\n4. 决策：点击'保存'按钮以保存账单。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC001_step7_20260302_171329_364224.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "test_fail",
+            "reason": "无法解析动作: do(action=\"Tap\", element=[494, 931])\n7. do(action=\"Tap\", element=[494, 931])\n8. do(action=\"Tap\", element=[494, 931])\n9. do(action=\"Tap\", element=[494, 931])"
+          },
+          "thinking": "1. 回顾：当前屏幕显示的是添加账单的界面，已经选择了支出类别为'医疗'，并且输入了金额'25'。\n2. 目标：根据测试用例，下一步是点击'保存'按钮以保存账单。\n3. 观察：在当前屏幕中，'支出'按钮位于坐标[494, 931]，并且是唯一一个可点击的按钮，因此下一步是点击'保存'按钮以保存账单。\n4. 决策：根据当前屏幕，下一步是点击'保存'按钮以保存账单。\n5. 决策：根据当前屏幕，下一步是点击'保存'按钮以保存账单。\n6.",
+          "success": false,
+          "message": "无法解析动作: do(action=\"Tap\", element=[494, 931])\n7. do(action=\"Tap\", element=[494, 931])\n8. do(action=\"Tap\", element=[494, 931])\n9. do(action=\"Tap\", element=[494, 931])",
+          "screenshot_path": "output/screenshots/TC001_step8_20260302_171342_782540.png"
+        }
+      ]
+    }
+  ]
+}
