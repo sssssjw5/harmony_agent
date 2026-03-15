@@ -1,0 +1,63 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-15T15:09:09.586176",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC006",
+      "name": "删除一条记账记录",
+      "status": "passed",
+      "message": "屏幕底部显示“删除成功”提示，列表中未包含“医疗”记录，符合预期结果中“显示删除成功提示”及“医疗记录已从列表中消失”的要求。",
+      "duration_seconds": 89.17038416862488,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              873,
+              293
+            ]
+          },
+          "thinking": "在App主页面的账单明细列表中，点击第一条记账记录（医疗）最右侧的减号按钮",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC006_step1_20260315_150757_164456.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              711,
+              549
+            ]
+          },
+          "thinking": "在弹出的确认删除对话框中，点击\"删除\"按钮",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC006_step2_20260315_150810_789517.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "医疗记录已从列表中消失，列表已更新，显示删除成功提示"
+          },
+          "thinking": "所有测试步骤已完成，现在验证预期结果：该条记账记录（医疗-25.00）已从列表中消失，列表已更新，屏幕显示\"删除成功\"提示",
+          "success": true,
+          "message": "医疗记录已从列表中消失，列表已更新，显示删除成功提示",
+          "screenshot_path": "output/screenshots/TC006_step3_20260315_150847_715947.png"
+        }
+      ]
+    }
+  ]
+}

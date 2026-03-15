@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>轻账 自动测试报告</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; background: #f5f7fa; color: #333; padding: 24px; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 24px; margin-bottom: 8px; }
+  .meta { color: #666; margin-bottom: 24px; font-size: 14px; }
+
+  .summary { display: flex; gap: 16px; margin-bottom: 24px; }
+  .summary .card { flex: 1; background: #fff; border-radius: 8px; padding: 16px; text-align: center; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .summary .card .num { font-size: 32px; font-weight: 700; }
+  .summary .card .label { font-size: 13px; color: #888; margin-top: 4px; }
+  .card.pass .num { color: #22c55e; }
+  .card.fail .num { color: #ef4444; }
+  .card.error .num { color: #f59e0b; }
+  .card.total .num { color: #3b82f6; }
+
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  th { background: #f8fafc; text-align: left; padding: 12px 16px; font-size: 13px; color: #666; border-bottom: 1px solid #e2e8f0; }
+  td { padding: 12px 16px; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+  tr.passed td { border-left: 3px solid #22c55e; }
+  tr.failed td { border-left: 3px solid #ef4444; }
+  tr.error td  { border-left: 3px solid #f59e0b; }
+
+  .badge { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+  .badge.passed { background: #dcfce7; color: #166534; }
+  .badge.failed { background: #fee2e2; color: #991b1b; }
+  .badge.error  { background: #fef3c7; color: #92400e; }
+
+  .message { max-width: 300px; word-break: break-word; }
+
+  .steps-row td { padding: 8px 16px; background: #fafbfc; }
+  .step { padding: 8px 0; border-bottom: 1px dashed #e2e8f0; font-size: 13px; }
+  .step:last-child { border-bottom: none; }
+  .step-status { font-weight: 600; }
+  .step.ok .step-status { color: #22c55e; }
+  .step.err .step-status { color: #ef4444; }
+  .step-action, .step-thinking { color: #555; margin-top: 2px; word-break: break-all; }
+  .screenshot-thumb { display: block; max-width: 200px; margin-top: 6px; border: 1px solid #e2e8f0; border-radius: 4px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>轻账 自动测试报告</h1>
+  <div class="meta">生成时间: 2026-03-15 15:43:17 &nbsp;|&nbsp; 总耗时: 99.6s</div>
+
+  <div class="summary">
+    <div class="card total"><div class="num">1</div><div class="label">总计</div></div>
+    <div class="card pass"><div class="num">1</div><div class="label">通过</div></div>
+    <div class="card fail"><div class="num">0</div><div class="label">失败</div></div>
+    <div class="card error"><div class="num">0</div><div class="label">错误</div></div>
+    <div class="card"><div class="num">100.0%</div><div class="label">通过率</div></div>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>名称</th><th>状态</th><th>耗时</th><th>步数</th><th>信息</th></tr>
+    </thead>
+    <tbody>
+      
+                <tr class="passed">
+                    <td>TC006</td>
+                    <td>滑动查看不同年月的账单记录</td>
+                    <td><span class="badge passed">PASS</span></td>
+                    <td>99.6s</td>
+                    <td>3</td>
+                    <td class="message">屏幕顶部左侧显示“2025年3月支出:”，右侧显示“2025年 3月”，符合“首页顶部显示2025年3月”的预期；中间账单列表区域显示“暂无账单记录”，符合“账单列表显示暂无账单记录”的预期。</td>
+                </tr>
+                <tr class="steps-row">
+                    <td colspan="6"><div class="step ok">
+                    <strong>步骤 1</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [707, 139]}</div>
+                    <div class="step-thinking">思考: 我需要执行测试用例的第1步，即点击首页顶部显示当前年月（2026年3月）的区域来展开日期选择器。在屏幕截图中，顶部显示"2026年 3月"的区域是可点击的，我需要点击这个区域来触发日期选择器的展开。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC006_step1_20260315_154158_338997.png" class="screenshot-thumb" alt="step 1" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 2</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Tap", "element": [707, 83]}</div>
+                    <div class="step-thinking">思考: 我观察到日期选择器已经展开，显示了多个年份和月份选项。现在需要执行测试步骤的第2步：在日期选择器中选择一个不同的历史月份。从当前屏幕可以看到有"2025年"等历史年份选项，我将点击"2025年"来选择不同的年份。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC006_step2_20260315_154221_176669.png" class="screenshot-thumb" alt="step 2" />
+                </div>
+<div class="step ok">
+                    <strong>步骤 3</strong>
+                    <span class="step-status">[OK]</span>
+                    <div class="step-action">动作: {"_metadata": "do", "action": "Assert", "expected": "首页顶部显示2025年3月，账单列表显示暂无账单记录"}</div>
+                    <div class="step-thinking">思考: 我观察到当前屏幕已经显示了2025年3月的账单页面，顶部显示"2025年3月支出:"，并且中间显示"暂无账单记录"。这表明日期选择器已经自动关闭，并且选择已经成功应用。现在需要执行测试步骤的第3步来确认选择，但由于选择器已经自动关闭，我可以直接进行验证。我将验证当前界面是否符合预期结果：首页顶部显示的日期已更新为2025年3月，并且账单列表已刷新为该月的记录（显示暂无记录）。</div>
+                    <img src="file:///Users/songjiawen/Desktop/PythonProject/Open-AutoGLM/output/screenshots/TC006_step3_20260315_154304_173384.png" class="screenshot-thumb" alt="step 3" />
+                </div></td>
+                </tr>
+                
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

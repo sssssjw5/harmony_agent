@@ -1,0 +1,120 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-15T15:22:41.568138",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC009",
+      "name": "添加支出记录 - 金额为0",
+      "status": "passed",
+      "message": "屏幕上显示了“账单金额无效”的提示，且账单金额为0，符合预期中“页面显示账单金额无效的提示”的要求。",
+      "duration_seconds": 135.81586623191833,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前屏幕显示的是轻账应用的主页面，显示了本月支出、收入以及多条记账记录。根据测试用例的第一步，需要点击页面底部的添加记账按钮（加号按钮）。在屏幕底部中间位置可以看到一个黑色的加号图标，对应的坐标是[499, 910]，这是添加记账的按钮。需要点击这个按钮来开始添加新的记账记录。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step1_20260315_152041_421923.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              209,
+              345
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step2_20260315_152057_063821.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step3_20260315_152117_371592.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "0"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step4_20260315_152133_655745.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              873,
+              906
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step5_20260315_152148_852269.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step6_20260315_152203_036449.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "页面显示账单金额无效的提示，不允许保存金额为0的记录"
+          },
+          "thinking": "",
+          "success": true,
+          "message": "页面显示账单金额无效的提示，不允许保存金额为0的记录",
+          "screenshot_path": "output/screenshots/TC009_step7_20260315_152222_279645.png"
+        }
+      ]
+    }
+  ]
+}

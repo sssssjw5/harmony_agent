@@ -1,0 +1,78 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-15T15:45:04.938728",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC009",
+      "name": "在统计页面切换不同月份",
+      "status": "passed",
+      "message": "屏幕上显示“收支统计”页面，月份为2月，且“支出”选项卡处于选中状态；月度统计区域明确显示“2月支出￥3.00”和“2月收入￥0.00”；下方“2月支出分类统计”模块中包含“餐饮”分类数据（占比100.0%，金额￥3.00），所有预期内容均与截图一致。",
+      "duration_seconds": 77.3367371559143,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              750,
+              931
+            ]
+          },
+          "thinking": "当前屏幕显示的是应用的主页面，底部导航栏有\"首页\"和\"统计\"两个选项。根据测试步骤第1步的要求，需要点击\"统计\"选项标签进入统计页面。在屏幕底部可以看到\"统计\"对应的可点击区域坐标为[750, 931]，因此需要点击该位置。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step1_20260315_154403_927284.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              439,
+              90
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step2_20260315_154416_304273.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              414,
+              217
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC009_step3_20260315_154429_791878.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "页面显示2月统计信息，包括2月支出￥3.00和2月收入￥0.00，以及2月支出分类统计中的餐饮数据"
+          },
+          "thinking": "",
+          "success": true,
+          "message": "页面显示2月统计信息，包括2月支出￥3.00和2月收入￥0.00，以及2月支出分类统计中的餐饮数据",
+          "screenshot_path": "output/screenshots/TC009_step4_20260315_154448_241871.png"
+        }
+      ]
+    }
+  ]
+}

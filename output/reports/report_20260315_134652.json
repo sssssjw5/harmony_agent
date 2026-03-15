@@ -1,0 +1,173 @@
+{
+  "suite_name": "轻账",
+  "timestamp": "2026-03-15T13:46:52.331119",
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "errors": 0
+  },
+  "results": [
+    {
+      "id": "TC004",
+      "name": "添加支出记录并填写备注",
+      "status": "passed",
+      "message": "屏幕上显示了购物类别的支出记录，金额为-199.90元（即199.9元），备注显示“买了一件衣服”，与预期结果一致。",
+      "duration_seconds": 213.86477065086365,
+      "steps": [
+        {
+          "index": 1,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              499,
+              910
+            ]
+          },
+          "thinking": "当前处于轻账App的主页面，需要执行测试用例的第一步：点击添加记账按钮。在屏幕底部中间位置有一个明显的加号按钮，坐标为[499, 910]，这是添加记账的入口，需要点击它来开始添加新的支出记录。",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step1_20260315_134333_859116.png"
+        },
+        {
+          "index": 2,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              403,
+              593
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step2_20260315_134348_013831.png"
+        },
+        {
+          "index": 3,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "199.9",
+            "element": [
+              742,
+              252
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step3_20260315_134405_570838.png"
+        },
+        {
+          "index": 4,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              895,
+              902
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step4_20260315_134426_898788.png"
+        },
+        {
+          "index": 5,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              681,
+              773
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step5_20260315_134439_972773.png"
+        },
+        {
+          "index": 6,
+          "action": {
+            "_metadata": "do",
+            "action": "Type",
+            "text": "买了一件衣服"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step6_20260315_134458_211300.png"
+        },
+        {
+          "index": 7,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              895,
+              902
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step7_20260315_134513_283561.png"
+        },
+        {
+          "index": 8,
+          "action": {
+            "_metadata": "do",
+            "action": "Tap",
+            "element": [
+              494,
+              931
+            ]
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step8_20260315_134527_136224.png"
+        },
+        {
+          "index": 9,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step9_20260315_134549_733236.png"
+        },
+        {
+          "index": 10,
+          "action": {
+            "_metadata": "do",
+            "action": "Back"
+          },
+          "thinking": "",
+          "success": true,
+          "message": null,
+          "screenshot_path": "output/screenshots/TC004_step10_20260315_134611_122776.png"
+        },
+        {
+          "index": 11,
+          "action": {
+            "_metadata": "do",
+            "action": "Assert",
+            "expected": "主页面显示新增的购物类别支出记录，金额为199.9元，备注显示'买了一件衣服'"
+          },
+          "thinking": "",
+          "success": true,
+          "message": "主页面显示新增的购物类别支出记录，金额为199.9元，备注显示'买了一件衣服'",
+          "screenshot_path": "output/screenshots/TC004_step11_20260315_134636_534111.png"
+        }
+      ]
+    }
+  ]
+}
